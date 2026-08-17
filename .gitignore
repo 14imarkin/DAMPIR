@@ -1,0 +1,6 @@
+dampir_env/
+__pycache__/
+.vscode/
+.pytest_cache/
+.vs/
+*.pyc
